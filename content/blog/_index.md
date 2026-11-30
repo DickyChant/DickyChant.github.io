@@ -1,6 +1,4 @@
 ---
-title: "Research notes"
+title: "Blog"
 description: "Personal notes on collider physics and research."
-build:
-  render: never
 ---

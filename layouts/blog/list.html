@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="shell blog-post" aria-labelledby="blog-title">
+  <header class="blog-post-header">
+    <h1 id="blog-title">{{ .Title }}</h1>
+    <p class="blog-post-meta">{{ .Description }}</p>
+  </header>
+  <div class="blog-index">
+    {{ range .RegularPages.ByDate.Reverse }}
+    <article class="blog-index-entry">
+      <p class="card-kicker"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p>{{ .Description }}</p>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

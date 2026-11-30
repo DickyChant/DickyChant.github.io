@@ -1,4 +1,4 @@
-{{- $avatar := resources.Get "images/sitian-qian.jpg" -}}
+{{- $avatar := resources.Get "images/sitian-qian-forum-thumbnail.webp" -}}
 {{- $avatarMark := $avatar.Fill "96x96 webp q84 Center" -}}
 <header class="site-header" data-header>
   <div class="shell header-inner">
@@ -17,6 +17,9 @@
       <a href="{{ site.Home.RelPermalink }}#about">About</a>
       <a href="{{ site.Home.RelPermalink }}#focus">Focus</a>
       <a href="{{ site.Home.RelPermalink }}#pieces">Pieces</a>
+      {{ with site.GetPage "/blog" }}
+      <a href="{{ .RelPermalink }}"{{ if eq $.Section "blog" }} class="is-active" aria-current="{{ if $.IsSection }}page{{ else }}location{{ end }}"{{ end }}>Blog</a>
+      {{ end }}
       <a href="{{ site.Home.RelPermalink }}#contact">Contact</a>
     </nav>
   </div>
