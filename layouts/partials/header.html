@@ -17,6 +17,9 @@
       <a href="{{ site.Home.RelPermalink }}#about">About</a>
       <a href="{{ site.Home.RelPermalink }}#focus">Focus</a>
       <a href="{{ site.Home.RelPermalink }}#pieces">Pieces</a>
+      {{ with site.GetPage "/blog" }}
+      <a href="{{ .RelPermalink }}"{{ if eq $.Section "blog" }} class="is-active" aria-current="{{ if $.IsSection }}page{{ else }}location{{ end }}"{{ end }}>Blog</a>
+      {{ end }}
       <a href="{{ site.Home.RelPermalink }}#contact">Contact</a>
     </nav>
   </div>

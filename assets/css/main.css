@@ -1788,3 +1788,25 @@ button:focus-visible {
   margin-inline: auto;
   border-radius: 0;
 }
+
+.blog-index-entry {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.blog-index-entry h2 {
+  margin-bottom: 0.6rem;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.blog-index-entry h2 a {
+  font-family: inherit;
+}
+
+.blog-index-entry > p:last-child {
+  margin-bottom: 0;
+  color: var(--ink-soft);
+}
