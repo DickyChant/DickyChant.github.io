@@ -1715,3 +1715,76 @@ button:focus-visible {
     transform: none;
   }
 }
+
+/* Long-form notes use the same paper, serif headings, and information labels. */
+.blog-post {
+  max-width: 760px;
+  padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.blog-post-header {
+  margin-bottom: 2rem;
+}
+
+.blog-post-header .eyebrow {
+  margin-block: 2rem 0.8rem;
+}
+
+.blog-post-header h1 {
+  margin-bottom: 0.7rem;
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 8vw, 5.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.blog-post-meta,
+.blog-post-figure figcaption {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.blog-post-figure {
+  margin: 0 0 2.25rem;
+}
+
+.blog-post-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.blog-post-figure figcaption {
+  margin-top: 0.6rem;
+}
+
+.blog-post-prose {
+  font-size: clamp(1rem, 2vw, 1.135rem);
+  overflow-wrap: break-word;
+}
+
+.blog-post-prose .footnotes {
+  margin-top: 2.4rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.blog-post-prose .footnotes hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.blog-post-prose .footnotes ol {
+  padding-inline-start: 1.5rem;
+}
+
+.paper-figure {
+  margin-block: 2rem;
+}
+
+.paper-figure img {
+  max-width: 610px;
+  margin-inline: auto;
+  border-radius: 0;
+}
