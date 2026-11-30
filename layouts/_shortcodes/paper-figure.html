@@ -1,0 +1,8 @@
+{{- $name := .Get "file" -}}
+{{- $image := .Page.Resources.GetMatch $name -}}
+{{- if not $image -}}{{ errorf "Missing paper figure %q for %s" $name .Page.Title }}{{- end -}}
+<figure class="blog-post-figure paper-figure">
+  <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}"
+       alt="{{ .Get "alt" }}" loading="lazy" decoding="async">
+  <figcaption>{{ .Get "caption" }} <a href="{{ .Get "source" }}">{{ .Get "credit" }}</a>.</figcaption>
+</figure>
