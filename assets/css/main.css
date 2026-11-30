@@ -1810,3 +1810,52 @@ button:focus-visible {
   margin-bottom: 0;
   color: var(--ink-soft);
 }
+
+/* Blog pages start below a compact, in-flow header rather than a fixed overlay. */
+.site-header--blog,
+.site-header--blog.is-scrolled {
+  position: relative;
+  color: var(--ink);
+  background: var(--paper);
+  border-color: var(--line);
+  backdrop-filter: none;
+}
+
+.site-header--blog .header-inner {
+  min-height: 58px;
+}
+
+.site-header--blog .wordmark-mark {
+  width: 34px;
+  height: 34px;
+  border-color: var(--line);
+}
+
+.site-header--blog .nav-toggle,
+.site-header--blog .site-nav a {
+  color: var(--ink);
+}
+
+.site-header--blog .site-nav a::after {
+  background: #2f7775;
+}
+
+@media (max-width: 960px) {
+  .site-header--blog .header-inner {
+    min-height: 52px;
+  }
+
+  .site-header--blog .nav-toggle {
+    min-height: 44px;
+  }
+
+  .js .site-header--blog .site-nav {
+    top: 100%;
+    background: var(--paper);
+    border-color: var(--line);
+  }
+
+  .js .site-header--blog .site-nav a {
+    border-color: var(--line);
+  }
+}
